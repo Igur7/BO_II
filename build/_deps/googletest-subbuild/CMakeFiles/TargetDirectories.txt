@@ -1,0 +1,3 @@
+C:/Users/IGOR/OneDrive/Pulpit/astudia/rok_II/BO/projekt/build/_deps/googletest-subbuild/CMakeFiles/googletest-populate.dir
+C:/Users/IGOR/OneDrive/Pulpit/astudia/rok_II/BO/projekt/build/_deps/googletest-subbuild/CMakeFiles/edit_cache.dir
+C:/Users/IGOR/OneDrive/Pulpit/astudia/rok_II/BO/projekt/build/_deps/googletest-subbuild/CMakeFiles/rebuild_cache.dir

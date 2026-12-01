@@ -1,0 +1,5 @@
+if(EXISTS "C:/Users/IGOR/OneDrive/Pulpit/astudia/rok_II/BO/projekt/build/bo_tests[1]_tests.cmake")
+  include("C:/Users/IGOR/OneDrive/Pulpit/astudia/rok_II/BO/projekt/build/bo_tests[1]_tests.cmake")
+else()
+  add_test(bo_tests_NOT_BUILT bo_tests_NOT_BUILT)
+endif()

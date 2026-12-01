@@ -1,0 +1,3 @@
+{
+    "cmake.cmakePath": "${env:ProgramFiles}/CMake/bin/cmake.exe"
+}

@@ -1,0 +1,9 @@
+{
+	"InstallScripts" : 
+	[
+		"C:/Users/IGOR/OneDrive/Pulpit/astudia/rok_II/BO/projekt/build/cmake_install.cmake",
+		"C:/Users/IGOR/OneDrive/Pulpit/astudia/rok_II/BO/projekt/build/_deps/googletest-build/cmake_install.cmake",
+		"C:/Users/IGOR/OneDrive/Pulpit/astudia/rok_II/BO/projekt/build/_deps/googletest-build/googletest/cmake_install.cmake"
+	],
+	"Parallel" : false
+}

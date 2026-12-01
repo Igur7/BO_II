@@ -1,0 +1,26 @@
+[
+{
+  "directory": "C:/Users/IGOR/OneDrive/Pulpit/astudia/rok_II/BO/projekt/build",
+  "command": "C:\\mingw64\\bin\\g++.exe  @CMakeFiles/bo_projekt.dir/includes_CXX.rsp -g -std=c++17 -o CMakeFiles\\bo_projekt.dir\\src\\main.cpp.obj -c C:\\Users\\IGOR\\OneDrive\\Pulpit\\astudia\\rok_II\\BO\\projekt\\src\\main.cpp",
+  "file": "C:/Users/IGOR/OneDrive/Pulpit/astudia/rok_II/BO/projekt/src/main.cpp",
+  "output": "CMakeFiles/bo_projekt.dir/src/main.cpp.obj"
+},
+{
+  "directory": "C:/Users/IGOR/OneDrive/Pulpit/astudia/rok_II/BO/projekt/build",
+  "command": "C:\\mingw64\\bin\\g++.exe  @CMakeFiles/bo_tests.dir/includes_CXX.rsp -g -std=c++17 -o CMakeFiles\\bo_tests.dir\\tests\\smoke_test.cpp.obj -c C:\\Users\\IGOR\\OneDrive\\Pulpit\\astudia\\rok_II\\BO\\projekt\\tests\\smoke_test.cpp",
+  "file": "C:/Users/IGOR/OneDrive/Pulpit/astudia/rok_II/BO/projekt/tests/smoke_test.cpp",
+  "output": "CMakeFiles/bo_tests.dir/tests/smoke_test.cpp.obj"
+},
+{
+  "directory": "C:/Users/IGOR/OneDrive/Pulpit/astudia/rok_II/BO/projekt/build/_deps/googletest-build/googletest",
+  "command": "C:\\mingw64\\bin\\g++.exe  @CMakeFiles/gtest.dir/includes_CXX.rsp -g -std=c++17 -Wall -Wshadow -Wundef -Wno-error=dangling-else -DGTEST_HAS_PTHREAD=0 -fexceptions -Wextra -Wno-unused-parameter -Wno-missing-field-initializers -o CMakeFiles\\gtest.dir\\src\\gtest-all.cc.obj -c C:\\Users\\IGOR\\OneDrive\\Pulpit\\astudia\\rok_II\\BO\\projekt\\build\\_deps\\googletest-src\\googletest\\src\\gtest-all.cc",
+  "file": "C:/Users/IGOR/OneDrive/Pulpit/astudia/rok_II/BO/projekt/build/_deps/googletest-src/googletest/src/gtest-all.cc",
+  "output": "_deps/googletest-build/googletest/CMakeFiles/gtest.dir/src/gtest-all.cc.obj"
+},
+{
+  "directory": "C:/Users/IGOR/OneDrive/Pulpit/astudia/rok_II/BO/projekt/build/_deps/googletest-build/googletest",
+  "command": "C:\\mingw64\\bin\\g++.exe  @CMakeFiles/gtest_main.dir/includes_CXX.rsp -g -std=c++17 -Wall -Wshadow -Wundef -Wno-error=dangling-else -DGTEST_HAS_PTHREAD=0 -fexceptions -Wextra -Wno-unused-parameter -Wno-missing-field-initializers -o CMakeFiles\\gtest_main.dir\\src\\gtest_main.cc.obj -c C:\\Users\\IGOR\\OneDrive\\Pulpit\\astudia\\rok_II\\BO\\projekt\\build\\_deps\\googletest-src\\googletest\\src\\gtest_main.cc",
+  "file": "C:/Users/IGOR/OneDrive/Pulpit/astudia/rok_II/BO/projekt/build/_deps/googletest-src/googletest/src/gtest_main.cc",
+  "output": "_deps/googletest-build/googletest/CMakeFiles/gtest_main.dir/src/gtest_main.cc.obj"
+}
+]
