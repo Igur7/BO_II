@@ -1,2 +1,2 @@
-ProjectSmokeTest.GoogleTestRuns 2 0.0914453
+ProjectSmokeTest.GoogleTestRuns 3 0.0732799
 ---

@@ -25,11 +25,39 @@
 	ProcessorClockFrequency="3600"
 	>
 	<Testing>
-		<StartDateTime>Dec 01 22:33 [NON-UTF-8-BYTE-0x8C]rodkowoeuropejski czas stand.</StartDateTime>
-		<StartTestTime>1796160811</StartTestTime>
-		<TestList/>
-		<EndDateTime>Dec 01 22:33 [NON-UTF-8-BYTE-0x8C]rodkowoeuropejski czas stand.</EndDateTime>
-		<EndTestTime>1796160811</EndTestTime>
+		<StartDateTime>Dec 01 22:40 [NON-UTF-8-BYTE-0x8C]rodkowoeuropejski czas stand.</StartDateTime>
+		<StartTestTime>1796161251</StartTestTime>
+		<TestList>
+			<Test>./ProjectSmokeTest.GoogleTestRuns</Test>
+		</TestList>
+		<Test Status="passed">
+			<Name>ProjectSmokeTest.GoogleTestRuns</Name>
+			<Path>.</Path>
+			<FullName>./ProjectSmokeTest.GoogleTestRuns</FullName>
+			<FullCommandLine>C:\Users\IGOR\OneDrive\Pulpit\astudia\rok_II\BO\projekt\build\bo_tests.exe "--gtest_filter=ProjectSmokeTest.GoogleTestRuns" "--gtest_also_run_disabled_tests"</FullCommandLine>
+			<Results>
+				<NamedMeasurement type="numeric/double" name="Execution Time">
+					<Value>0.0369491</Value>
+				</NamedMeasurement>
+				<NamedMeasurement type="numeric/double" name="Processors">
+					<Value>1</Value>
+				</NamedMeasurement>
+				<NamedMeasurement type="text/string" name="Completion Status">
+					<Value>Completed</Value>
+				</NamedMeasurement>
+				<NamedMeasurement type="text/string" name="Command Line">
+					<Value>C:\Users\IGOR\OneDrive\Pulpit\astudia\rok_II\BO\projekt\build\bo_tests.exe "--gtest_filter=ProjectSmokeTest.GoogleTestRuns" "--gtest_also_run_disabled_tests"</Value>
+				</NamedMeasurement>
+				<NamedMeasurement type="text/string" name="Environment">
+					<Value>#CTEST_RESOURCE_GROUP_COUNT=</Value>
+				</NamedMeasurement>
+				<Measurement>
+					<Value encoding="base64" compression="gzip">eJyNkE1rwkAQhu/5FXPUQwL2KHhoawmhYCSpJ0fCmoyydbMbdmft3282EbFC0TnN8D7z8U7htZb6CK2QejKFgzUtvM9x48g6zNK8wFzT0soz4dqrTjIKx76RAq05VVmGbzl21nzTiXHvpWqwaqhzeDTmqIjJcexsfVPiUIasCjuTuo5WhmkO6YDAV6/AQSomCwtYh9E1l605UVCSkQpp4bWLtotr7KC4eJkBD0OCl0vuvGRKom18jR2kyuyFGnXSZ2mNbkn3LHHsuzv4dub9UdEWis0Khtg9PnkEIf98DMNk9gKtmz5/y6UD2LBQ0+g5x0zCxo350X//+d8fwQqd3C3qXa1fy/JjGV4wwkn0C+mQyS0=</Value>
+				</Measurement>
+			</Results>
+		</Test>
+		<EndDateTime>Dec 01 22:40 [NON-UTF-8-BYTE-0x8C]rodkowoeuropejski czas stand.</EndDateTime>
+		<EndTestTime>1796161252</EndTestTime>
 		<ElapsedMinutes>0</ElapsedMinutes>
 	</Testing>
 </Site>
