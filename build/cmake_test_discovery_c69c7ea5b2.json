@@ -1,0 +1,17 @@
+{
+  "tests": 1,
+  "name": "AllTests",
+  "testsuites": [
+    {
+      "name": "ProjectSmokeTest",
+      "tests": 1,
+      "testsuite": [
+        {
+          "name": "GoogleTestRuns",
+          "file": "C:\\Users\\IGOR\\OneDrive\\Pulpit\\astudia\\rok_II\\BO\\projekt\\tests\\smoke_test.cpp",
+          "line": 3
+        }
+      ]
+    }
+  ]
+}

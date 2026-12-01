@@ -1,0 +1,30 @@
+Start testing: Dec 01 22:34 Œrodkowoeuropejski czas stand.
+----------------------------------------------------------
+1/1 Testing: ProjectSmokeTest.GoogleTestRuns
+1/1 Test: ProjectSmokeTest.GoogleTestRuns
+Command: "C:/Users/IGOR/OneDrive/Pulpit/astudia/rok_II/BO/projekt/build/bo_tests.exe" "--gtest_filter=ProjectSmokeTest.GoogleTestRuns" "--gtest_also_run_disabled_tests"
+Directory: C:/Users/IGOR/OneDrive/Pulpit/astudia/rok_II/BO/projekt/build
+"ProjectSmokeTest.GoogleTestRuns" start time: Dec 01 22:34 Œrodkowoeuropejski czas stand.
+Output:
+----------------------------------------------------------
+Running main() from C:\Users\IGOR\OneDrive\Pulpit\astudia\rok_II\BO\projekt\build\_deps\googletest-src\googletest\src\gtest_main.cc
+Note: Google Test filter = ProjectSmokeTest.GoogleTestRuns
+[==========] Running 1 test from 1 test suite.
+[----------] Global test environment set-up.
+[----------] 1 test from ProjectSmokeTest
+[ RUN      ] ProjectSmokeTest.GoogleTestRuns
+[       OK ] ProjectSmokeTest.GoogleTestRuns (0 ms)
+[----------] 1 test from ProjectSmokeTest (0 ms total)
+
+[----------] Global test environment tear-down
+[==========] 1 test from 1 test suite ran. (1 ms total)
+[  PASSED  ] 1 test.
+<end of output>
+Test time =   0.18 sec
+----------------------------------------------------------
+Test Passed.
+"ProjectSmokeTest.GoogleTestRuns" end time: Dec 01 22:34 Œrodkowoeuropejski czas stand.
+"ProjectSmokeTest.GoogleTestRuns" time elapsed: 00:00:00
+----------------------------------------------------------
+
+End testing: Dec 01 22:34 Œrodkowoeuropejski czas stand.
